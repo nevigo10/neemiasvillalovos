@@ -1525,12 +1525,12 @@
 
       <div class="portfolio-toolbar">
         <div class="portfolio-filters" role="group" aria-label="Filtrar proyectos del portafolio por categoría">
-          <button type="button" class="filter-btn" data-filter="todos" aria-pressed="true">Todos (8)</button>
-          <button type="button" class="filter-btn" data-filter="webgis" aria-pressed="false">WebGIS y Apps (3)</button>
+          <button type="button" class="filter-btn" data-filter="todos" aria-pressed="true">Todos (9)</button>
+          <button type="button" class="filter-btn" data-filter="webgis" aria-pressed="false">WebGIS y Apps (4)</button>
           <button type="button" class="filter-btn" data-filter="cartografia" aria-pressed="false">Cartografía y BI (3)</button>
           <button type="button" class="filter-btn" data-filter="automatizacion" aria-pressed="false">Automatización y OGC (2)</button>
         </div>
-        <p class="filter-status" id="filter-status" aria-live="polite">Mostrando 8 de 8 proyectos</p>
+        <p class="filter-status" id="filter-status" aria-live="polite">Mostrando 9 de 9 proyectos</p>
       </div>
 
       <div class="portfolio-grid">
@@ -1586,7 +1586,45 @@
           </div>
         </article>
 
-        <!-- 2. Dashboard Áreas Protegidas -->
+        <!-- 2. GEOPORTAL SIG Honduras -->
+        <article class="project-card" data-category="webgis">
+          <div class="project-media">
+            <img class="cover" src="images/geoportalsig.jpg" alt="Captura del Geoportal SIG de Honduras con mapas MapTiler, Network Analysis, Efecto Araña, selección poblacional e isocronas">
+            <button type="button" class="zoom-trigger" data-src="images/geoportalsig.jpg" data-title="GEOPORTAL SIG — Análisis Territorial de Honduras">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/>
+              </svg>
+              Ampliar
+            </button>
+          </div>
+          <div class="project-body">
+            <div class="project-meta-top">
+              <span class="category-badge">WebGIS · Análisis Espacial</span>
+              <span class="featured-label">En producción</span>
+            </div>
+            <h3>GEOPORTAL SIG — Análisis Territorial de Honduras</h3>
+            <p>
+              Geoportal interactivo con mapas base MapTiler y cartografía SINIT (+48,000 entidades: asentamientos, centros de salud, educación y 19,393 km de red vial). Integra Efecto Araña multi-capa, rutas dinámicas tipo Network Analysis (Dijkstra), selección espacial con sumatoria poblacional e isocronas por distancia y tiempo.
+            </p>
+            <ul class="tech-list" aria-label="Tecnologías utilizadas">
+              <li>Leaflet</li>
+              <li>MapTiler</li>
+              <li>Network Analysis</li>
+              <li>Turf.js</li>
+              <li>JavaScript</li>
+            </ul>
+            <div class="project-actions">
+              <a class="btn btn-primary" href="https://nevigo10.github.io/Geoportal-SIG-Honduras/" target="_blank" rel="noopener noreferrer">
+                Ver Geoportal en Vivo
+              </a>
+              <a class="btn btn-outline" href="https://github.com/nevigo10/Geoportal-SIG-Honduras" target="_blank" rel="noopener noreferrer">
+                Código en GitHub
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. Dashboard Áreas Protegidas -->
         <article class="project-card" data-category="cartografia">
           <div class="project-media">
             <img src="images/DashboardAP.jpg" alt="Dashboard en Power BI de Áreas Protegidas de Honduras mostrando 3.58 millones de hectáreas">
